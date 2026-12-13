@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "末日外送｜DEAD ROUTE",
+  "short_name": "末日外送",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101918",
+  "theme_color": "#101918",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
